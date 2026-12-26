@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         komascroll
 // @namespace    https://komascroll.local/
-// @version      2.3.0
-// @description  KomaScroll : défilement automatique et bulles traduites pendant la lecture, pour mangas et manhwas, sur iPhone (Safari) et ordinateur.
+// @version      2.4.0
+// @description  KomaScroll : défilement réglable pour les articles, romans, mangas et manhwas, avec traduction des images sur iPhone et ordinateur.
 // @author       KomaScroll
 // @updateURL    https://raw.githubusercontent.com/smattoir/komascroll-maj/main/komascroll.meta.js
 // @downloadURL  https://raw.githubusercontent.com/smattoir/komascroll-maj/main/komascroll.user.js
