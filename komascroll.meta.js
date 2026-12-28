@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         komascroll
 // @namespace    https://komascroll.local/
-// @version      2.5.0
+// @version      2.6.0
 // @description  KomaScroll : profils de lecture, défilement automatique, reprise au paragraphe et traduction du texte et des images sur le Web.
 // @author       KomaScroll
 // @updateURL    https://raw.githubusercontent.com/smattoir/komascroll-maj/main/komascroll.meta.js
@@ -23,6 +23,7 @@
 // @connect      api.ocr.space
 // @connect      generativelanguage.googleapis.com
 // @connect      raw.githubusercontent.com
+// @connect      cdn.jsdelivr.net
 // @connect      *
 // @run-at       document-idle
 // @noframes
